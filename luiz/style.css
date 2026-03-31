@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a4a7a;
+    background-image: radial-gradient(#2664a2 20%, transparent 20%), radial-gradient(#2664a2 20%, transparent 20%);
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px;
+    font-family: 'Arial', sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px;
+}
+
+h1 {
+    font-family: 'Luckiest Guy', cursive;
+    color: #ffcc00;
+    text-shadow: 3px 3px 0px #000;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.imagem-rei2 {
+    height: 250px; 
+    display: block;
+    margin: -30px auto -40px auto; 
+}
+
+
+.imagem-rei {
+    display: none;
+}
+
+.container {
+    background: #f3f3f3;
+    border: 6px solid #4e342e;
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+    max-width: 600px;
+    color: #333;
+    box-shadow: 0 8px 0 #2d1d19;
+    margin-top: 0; 
+    position: relative;
+}
+
+h2 {
+    font-family: 'Luckiest Guy', cursive;
+    color: #ffcc00;
+    text-shadow: 2px 2px 0px #000;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border: 3px solid #bdc3c7;
+    border-radius: 8px;
+}
+
+input[type="submit"], a.voltar {
+    background: linear-gradient(to bottom, #ffcc00 0%, #ff9900 100%);
+    border: none;
+    border-bottom: 5px solid #cc7a00;
+    border-radius: 10px;
+    color: white;
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 18px;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 8px solid #3498db;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    color: #2c3e50;
+}
+
+/* Container para a lista de contatos */
+.lista-contatos {
+    width: 100%;
+    max-width: 550px;
+    margin-top: 20px;
+}
+
+/* Cada contato vira uma "Carta" */
+.card {
+    background: #ffffff;
+    border: 3px solid #4e342e; /* Borda cor de madeira */
+    border-radius: 12px;
+    margin-bottom: 15px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between; /* Texto na esquerda, botões na direita */
+    align-items: center;
+    box-shadow: 0 4px 0 #2d1d19;
+    color: #333;
+}
+
+/* Estilo do texto dentro do card */
+.card-info {
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Área dos botões Editar e Excluir */
+.card-acoes {
+    display: flex;
+    gap: 10px; /* Espaço entre os botões */
+}
+
+/* Estilo base para os links de ação */
+.btn-acao {
+    font-family: 'Luckiest Guy', cursive;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: white;
+    text-shadow: 1px 1px 0px #000;
+    transition: transform 0.1s;
+    border-bottom: 3px solid rgba(0,0,0,0.2);
+}
+
+.btn-acao:active {
+    transform: translateY(2px);
+}
+
+/* Botão Editar (Verde) */
+.btn-editar {
+    background: linear-gradient(to bottom, #7ed321, #417505);
+}
+
+/* Botão Excluir (Vermelho) */
+.btn-excluir {
+    background: linear-gradient(to bottom, #ff5f5f, #b71c1c);
+}
